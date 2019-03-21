@@ -36,6 +36,13 @@ Clicking with the mouse on the board results in the circle or cross being added 
 
 ## Gameplay
 
+- Game starts with empty 3x3 board.
+- Players have a symbol - either X or O and it stays the same for the whole game.
+- X or O starts first - this alternates between games.
+- On a player's turn they must choose 1 square to place their symbol. They can only place their symbol in a square that is unoccupied by another symbol.
+- Once a player finishes their turn, it is the other player's turn.
+- The game ends when a player has 3 of their symbol in a row ( horizontal, vertical or diagonal). That player wins that game.
+- Alternatively, if neither player gets 3 in a row, the game ends once all squares are occupied.
 
 ## Assets
 
