@@ -24,7 +24,7 @@ Fun kids music
 
 ## Game screens and flow
 
-
+![Lab3_Diagram](https://user-images.githubusercontent.com/33645953/54741276-f374c700-4bf8-11e9-9014-71752fa04cca.jpg)
 ## User Interface
 The main gameplay screen will have the tic tac toe board as well as information about the 2 players - such as their names and their symbol.
 
