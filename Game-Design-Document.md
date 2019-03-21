@@ -26,7 +26,7 @@ Fun kids music
 
 
 ## User Interface
-
+![](https://user-images.githubusercontent.com/48510499/54740863-8f053800-4bf7-11e9-8f86-d31a4e6478c3.png)
 
 ## Gameplay
 
