@@ -17,13 +17,19 @@ Players try to get 3 of their symbol in a row.
 Windows
 
 ### Visual style
+Chalk on a chalkboard theme - fake hand drawn
 
-### audio style
+### Audio style
+Fun kids music
 
 ## Game screens and flow
 
+
 ## User Interface
+
 
 ## Gameplay
 
+
 ## Assets
+
