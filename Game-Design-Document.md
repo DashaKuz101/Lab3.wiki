@@ -26,6 +26,12 @@ Fun kids music
 
 
 ## User Interface
+The main gameplay screen will have the tic tac toe board as well as information about the 2 players - such as their names and their symbol.
+
+The interface will display whose turn it is to place a circle or cross.
+
+Clicking with the mouse on the board results in the circle or cross being added to the board. A sound is played and an animation is played. After a small delay the next player can have their turn.
+
 ![](https://user-images.githubusercontent.com/48510499/54740863-8f053800-4bf7-11e9-8f86-d31a4e6478c3.png)
 
 ## Gameplay
